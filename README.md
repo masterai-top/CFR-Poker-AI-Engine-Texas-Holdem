@@ -72,3 +72,9 @@
 ## 联系与授权
 
 项目合作与商用授权以仓库维护者公布的信息为准。提交 Issue 时请包含操作系统、编译器版本、复现步骤和必要日志。
+
+
+Telegram `@xuzongbin001` 
+
+Email `masterai918@gmail.com` 
+
