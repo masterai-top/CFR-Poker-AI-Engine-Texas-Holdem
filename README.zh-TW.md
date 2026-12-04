@@ -58,3 +58,9 @@
 - [多人 CFR 德州 AI 繁體專頁](https://masterai-top.github.io/CFR-Poker-AI-Engine-Texas-Holdem/zh-tw/)
 - [簡體中文](https://masterai-top.github.io/CFR-Poker-AI-Engine-Texas-Holdem/zh-cn/)
 - [English](https://masterai-top.github.io/CFR-Poker-AI-Engine-Texas-Holdem/en/)
+
+## 联系：
+
+Telegram `@xuzongbin001` 
+
+Email `masterai918@gmail.com` 
